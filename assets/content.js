@@ -615,7 +615,7 @@ window.PORTFOLIO_CONTENT = {
         },
         {
           "label": "IEEE contest results",
-          "href": "https://sscs.ieee.org/education/sscs-arduino-contest/"
+          "href": "https://arduino-contest.sscs.ieee.org/winners"
         }
       ],
       "media": {
