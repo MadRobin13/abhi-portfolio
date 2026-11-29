@@ -867,5 +867,23 @@ window.ABHI_ARCHIVE = [
       1170,
       1560
     ]
+  },
+  {
+    "id": "46-ican-sort-community-impact-recognition",
+    "type": "photo",
+    "group": "ican-sort",
+    "groups": [
+      "ican-sort",
+      "samsung"
+    ],
+    "title": "ICanSort Community Impact Recognition Award with MP Sima Acan",
+    "src": "assets/media/photos/46-ican-sort-community-impact-recognition.webp",
+    "original": "assets/media/photos/46-ican-sort-community-impact-recognition.webp",
+    "originalName": "C3B808D7-58F4-4600-A9FA-789BD7321477.jpeg",
+    "review": false,
+    "dimensions": [
+      1152,
+      1536
+    ]
   }
 ];
