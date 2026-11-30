@@ -78,12 +78,7 @@ window.PORTFOLIO_CONTENT = {
       "title": "ICanSort",
       "summary": "I led the software, electrical integration and much of the CAD for our recycling robot. Our team became a 2026 Samsung Solve for Tomorrow national finalist.",
       "detail": "Computer vision · Robotics",
-      "links": [
-        {
-          "label": "Samsung",
-          "href": "https://news.samsung.com/ca/samsung-canada-announces-winners-of-the-2025-2026-solve-for-tomorrow-contest"
-        }
-      ]
+      "links": []
     },
     {
       "id": "navi",
@@ -185,10 +180,6 @@ window.PORTFOLIO_CONTENT = {
         {
           "label": "Printables models",
           "href": "https://www.printables.com/@mando13_1132886"
-        },
-        {
-          "label": "Transformers Mirage accessory",
-          "href": "https://cults3d.com/en/3d-model/game/shoulder-cannon-holder-for-transformers-kingdom-mirage-biggestbird"
         }
       ]
     }
@@ -314,7 +305,7 @@ window.PORTFOLIO_CONTENT = {
       "date": "2024",
       "title": "Eureka Hacks",
       "outcome": "Best Use of AI · Best .xyz Domain",
-      "body": "Our ABC2XYZ team received both awards for its hackathon project.",
+      "body": "Our team built ABC2XYZ to help people with dietary restrictions share food across cultures. We won the Best Use of AI Award and Best .xyz Domain Award at Eureka Hacks 2024.",
       "links": [
         {
           "label": "FoodABC2XYZ Devpost",
@@ -728,12 +719,7 @@ window.PORTFOLIO_CONTENT = {
       ],
       "result": "Developed a functional recycling and educational system, presented live to Samsung. ICanSort reached national finalist status in Samsung Solve for Tomorrow Canada and secured CAD $5,000 to purchase technology for our school.",
       "recognition": "Samsung Solve for Tomorrow Canada national finalist, 2026. CAD $5,000 awarded to purchase technology for our school.",
-      "links": [
-        {
-          "label": "Samsung Solve for Tomorrow",
-          "href": "https://news.samsung.com/ca/samsung-canada-announces-winners-of-the-2025-2026-solve-for-tomorrow-contest"
-        }
-      ],
+      "links": [],
       "media": {
         "id": "ican-hero",
         "title": "ICanSort, meet Bin-E",
