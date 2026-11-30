@@ -19,15 +19,17 @@ const pages = [index,about,code,recognitions,media,site,archive];
 for (const p of pages) {
   assert(!/[\u2013\u2014]/.test(p), 'No en/em dashes in public page source or displayed content');
 }
-assert(about.includes('2019 through LEGO League'));
+assert(about.includes('LEGO League from 2019 to 2021'));
 assert(about.includes('FRC in September 2022'));
 assert(!about.includes("figuring out why something doesn't work"));
 assert(!about.includes('test, troubleshoot, and improve'));
-assert(index.includes('2019 through LEGO League'));
-assert(index.includes('spent one year in FTC'));
-assert(about.includes('spent one year in FIRST Tech Challenge (FTC) as Design Lead'));
-assert(content.featured.some(x=>x.id==='frc-1360' && x.summary.includes('spent one year in FTC')));
-assert(content.featured.some(x=>x.id==='frc-1360' && x.summary.includes('2019')));
+assert(index.includes('LEGO League from 2019 to 2021'));
+assert(index.includes('spent 2021 to 2022 in FTC'));
+assert(about.includes('spent the 2021 to 2022 season in FIRST Tech Challenge (FTC) as Design Lead'));
+assert(content.featured.some(x=>x.id==='frc-1360' && x.summary.includes('spent 2021 to 2022 in FTC')));
+assert(content.featured.some(x=>x.id==='frc-1360' && x.summary.includes('2019 to 2021')));
+assert(code.includes('"date": "2019 to 2021",\n      "title": "FIRST LEGO League"'));
+assert(code.includes('"date": "2021 to 2022",\n      "title": "FIRST Tech Challenge"'));
 assert(content.projects.some(x=>x.slug==='navi' && x.summary.includes('NAVI')));
 assert.equal(mediaMap.navi.image,'assets/media/photos/44-navi-solo.webp');
 assert.equal(mediaMap.navi.video,null);

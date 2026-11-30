@@ -4,7 +4,7 @@ window.PORTFOLIO_CONTENT = {
       "id": "frc-1360",
       "tier": "flagship",
       "title": "FRC 1360",
-      "summary": "I started in Team 1360’s FIRST community through LEGO League in 2019, spent one year in FTC and joined FRC in September 2022. I led programming for the 2025 and 2026 robots, working on autonomous scoring and shots calculated while driving. Orbit Robotics qualified for the 2026 FIRST Championship.",
+      "summary": "I started in Team 1360’s FIRST community through LEGO League from 2019 to 2021, spent 2021 to 2022 in FTC and joined FRC in September 2022. I led programming for the 2025 and 2026 robots, working on autonomous scoring and shots calculated while driving. Orbit Robotics qualified for the 2026 FIRST Championship.",
       "detail": "Java · WPILib · PhotonVision",
       "links": [
         {
@@ -196,7 +196,7 @@ window.PORTFOLIO_CONTENT = {
   "highlights": [
     {
       "title": "Programming Lead · FRC 1360",
-      "text": "FIRST with Team 1360 since 2019, progressing from FLL to FTC to FRC. FRC programmer since September 2022 and lead for two seasons.",
+      "text": "FIRST with Team 1360 since 2019, with FLL from 2019 to 2021 and FTC from 2021 to 2022. FRC programmer since September 2022 and lead for two seasons.",
       "href": "/activities#frc-1360"
     },
     {
@@ -267,8 +267,8 @@ window.PORTFOLIO_CONTENT = {
       "id": "frc",
       "date": "FRC since September 2022",
       "title": "Orbit Robotics · FRC Team 1360",
-      "outcome": "Started in FIRST LEGO League in 2019, spent one year in FTC and joined FRC in September 2022. Led programming for the 2025 and 2026 seasons.",
-      "body": "I joined Team 1360’s FIRST community through LEGO League in 2019, spent one year in FTC and moved into FRC in September 2022. I led programming for two seasons. Our team earned the Quality Award in 2025 and several district and provincial awards in 2026, including FIRST Impact and Engineering Inspiration. Orbit Robotics qualified for the 2026 FIRST Championship.",
+      "outcome": "Participated in FIRST LEGO League from 2019 to 2021, spent 2021 to 2022 in FTC and joined FRC in September 2022. Led programming for the 2025 and 2026 seasons.",
+      "body": "I joined Team 1360’s FIRST community through LEGO League from 2019 to 2021, spent 2021 to 2022 in FTC and moved into FRC in September 2022. I led programming for two seasons. Our team earned the Quality Award in 2025 and several district and provincial awards in 2026, including FIRST Impact and Engineering Inspiration. Orbit Robotics qualified for the 2026 FIRST Championship.",
       "links": [
         {
           "label": "Leadership & contribution",
@@ -329,7 +329,7 @@ window.PORTFOLIO_CONTENT = {
       "date": "FIRST since 2019, FRC since September 2022",
       "title": "Orbit Robotics · FRC 1360",
       "outcome": "Four FRC seasons; Programming Lead for 2024 to 25 and 2025 to 26",
-      "body": "I started in LEGO League in 2019, spent one year in FTC and joined FRC in September 2022. I led the programming subteam for the 2025 and 2026 seasons, working on vision alignment and autonomous scoring while mentoring around 17 to 20 programmers. I also served as Human Player during competition.",
+      "body": "I competed in LEGO League from 2019 to 2021, spent 2021 to 2022 in FTC and joined FRC in September 2022. I led the programming subteam for the 2025 and 2026 seasons, working on vision alignment and autonomous scoring while mentoring around 17 to 20 programmers. I also served as Human Player during competition.",
       "links": [
         {
           "label": "2025 robot code",
@@ -384,10 +384,10 @@ window.PORTFOLIO_CONTENT = {
     },
     {
       "id": "fll",
-      "date": "Started in 2019",
+      "date": "2019 to 2021",
       "title": "FIRST LEGO League",
       "outcome": "Participant, then mentor",
-      "body": "I started in FIRST LEGO League in 2019, spent three seasons competing and later returned as a mentor. I helped younger students program their robots and work on their innovation projects.",
+      "body": "I competed in FIRST LEGO League from 2019 to 2021 and later returned as a mentor. I helped younger students program their robots and work on their innovation projects.",
       "links": [
         {
           "label": "FIRST LEGO League",
@@ -397,10 +397,10 @@ window.PORTFOLIO_CONTENT = {
     },
     {
       "id": "ftc",
-      "date": "One year before FRC",
+      "date": "2021 to 2022",
       "title": "FIRST Tech Challenge",
       "outcome": "Design Lead",
-      "body": "After LEGO League, I spent one year in FIRST Tech Challenge as Design Lead before joining FRC. It helped me build the mechanical design habits I later brought to larger robots and independent CAD projects.",
+      "body": "After LEGO League, I spent the 2021 to 2022 season in FIRST Tech Challenge as Design Lead before joining FRC. It helped me build the mechanical design habits I later brought to larger robots and independent CAD projects.",
       "links": [
         {
           "label": "FIRST programs",
@@ -482,7 +482,7 @@ window.PORTFOLIO_CONTENT = {
       "category": "Autonomous robotics",
       "period": "FIRST since 2019, FRC since September 2022",
       "headline": "Autonomous scoring, engineered for competition.",
-      "summary": "I joined Team 1360’s FIRST community in 2019 through LEGO League, spent one year in FTC and moved into FRC in September 2022. As Programming Lead in 2025 and 2026, I worked on autonomous routines and using camera vision alignment for our competition robots.",
+      "summary": "I joined Team 1360’s FIRST community through LEGO League from 2019 to 2021, spent 2021 to 2022 in FTC and moved into FRC in September 2022. As Programming Lead in 2025 and 2026, I worked on autonomous routines and using camera vision alignment for our competition robots.",
       "role": "FIRST participant since 2019. FRC member since September 2022, Programming Lead for the 2025 and 2026 seasons.",
       "tools": [
         "Java",
