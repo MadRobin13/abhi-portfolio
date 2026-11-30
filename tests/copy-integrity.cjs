@@ -41,13 +41,11 @@ assert(!read('assets/media-explorer.js').includes('${thumb(m)}<small>'));
 for (const profile of ['github.com/MadRobin13','linkedin.com/in/abhimanyu','devpost.com/MadRobin13','printables.com/@mando13_1132886','cults3d.com/en/users/MadRobin13','mailto:madrobin1340@gmail.com']) {
   assert(about.includes(profile), 'Missing About profile: '+profile);
 }
-assert(logo.includes('A — Abhi monogram'), 'Original ASCII A logo restored');
-assert(logo.includes('<text x="20" y="30">   ##   </text>'), 'Original logo glyph pattern retained');
-assert((logo.match(/<text /g) || []).length === 7, 'Original seven-row logo retained');
-assert(logo.includes('<text') && logo.includes('viewBox="0 0 128 128"'));
+assert(logo.includes('ASCII A monogram'), 'Supplied ASCII A logo retained');
+assert(logo.includes('data-char=') && logo.includes('viewBox="0 0 128 128"'));
 assert(!index.includes('pause-art'));
 assert(site.includes("const visualKinds"));
 assert(recognitions.includes("setInterval(tick, 4100)"));
 assert(mediaMap['pet-filament'].video.includes('pet-filament-demo-verified'));
 assert(mediaMap['led-matrix'].video.includes('strobe-led-matrix-verified'));
-console.log('PASS: No en/em dashes; 2019 FIRST and 2022 FRC timeline; natural About copy; all profile links; NAVI photographs and simplified labels; original ASCII logo; prior media and awards intact.');
+console.log('PASS: No en/em dashes; 2019 FIRST and 2022 FRC timeline; natural About copy; all profile links; NAVI photographs and simplified labels; supplied ASCII logo; prior media and awards intact.');

@@ -1,0 +1,32 @@
+/* The supplied ASCII frames, timed exactly as in the looping GIF. */
+.logo-animation{display:inline-grid;position:relative;flex:none;vertical-align:middle}
+.logo-animation > img{display:block;grid-area:1/1}
+.logo-animation::after{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;background-image:url("abhi-mark-hover.png");background-size:400% 400%;background-position:0% 0%;background-repeat:no-repeat}
+.site-mark:hover .logo-animation > img{transform:none}
+@media (prefers-reduced-motion: no-preference){
+  .site-mark:focus-visible .logo-animation > img,.rail-wordmark:focus-visible .logo-animation > img{opacity:0}
+  .site-mark:focus-visible .logo-animation::after,.rail-wordmark:focus-visible .logo-animation::after{opacity:1;animation:ascii-logo-corruption 1480ms steps(1,end) infinite}
+}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){
+  .logo-animation:hover > img{opacity:0}
+  .logo-animation:hover::after{opacity:1;animation:ascii-logo-corruption 1480ms steps(1,end) infinite}
+}
+@keyframes ascii-logo-corruption{
+  0.000000%{background-position:0.00000000% 0.00000000%}
+  10.135135%{background-position:33.33333333% 0.00000000%}
+  14.864865%{background-position:66.66666667% 0.00000000%}
+  19.594595%{background-position:100.00000000% 0.00000000%}
+  24.324324%{background-position:0.00000000% 33.33333333%}
+  29.054054%{background-position:33.33333333% 33.33333333%}
+  33.783784%{background-position:66.66666667% 33.33333333%}
+  38.513514%{background-position:100.00000000% 33.33333333%}
+  43.243243%{background-position:0.00000000% 66.66666667%}
+  47.972973%{background-position:33.33333333% 66.66666667%}
+  52.702703%{background-position:66.66666667% 66.66666667%}
+  57.432432%{background-position:100.00000000% 66.66666667%}
+  62.162162%{background-position:0.00000000% 100.00000000%}
+  66.891892%{background-position:33.33333333% 100.00000000%}
+  71.621622%{background-position:66.66666667% 100.00000000%}
+  76.351351%{background-position:100.00000000% 100.00000000%}
+  100%{background-position:0% 0%}
+}
