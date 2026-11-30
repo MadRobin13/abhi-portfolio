@@ -3,18 +3,18 @@
   // Recognitions drawn from verified application and portfolio records. Team awards are identified as such.
   const awards = [
   {
-    "title": "IEEE SSCS Arduino Contest",
-    "description": "Second place worldwide, high school category, 2025",
+    "title": "International Second Place Award",
+    "description": "IEEE SSCS Arduino Contest, high school category, 2025",
     "href": "#recognition"
   },
   {
-    "title": "Youth Climate Action Fund",
-    "description": "$6,000 project grant for the PET filament maker",
+    "title": "$6,000 Climate Action Grant",
+    "description": "Youth Climate Action Fund for the PET filament maker",
     "href": "#recognition"
   },
   {
-    "title": "Samsung Solve for Tomorrow",
-    "description": "National finalist for our recycling robot, 2026",
+    "title": "$5,000 National Finalist",
+    "description": "Samsung Solve for Tomorrow, 2026",
     "href": "#recognition"
   },
   {
@@ -53,18 +53,18 @@
     "href": "#recognition"
   },
   {
-    "title": "Hack the Ridge",
-    "description": "Overall winner for SymptoAI in 2024",
+    "title": "First Place Award",
+    "description": "Hack the Ridge for SymptoAI, 2024",
     "href": "#recognition"
   },
   {
-    "title": "Eureka Hacks",
-    "description": "Best Use of AI for ABC2XYZ in 2024",
+    "title": "Best Use of AI Award",
+    "description": "Eureka Hacks for ABC2XYZ, 2024",
     "href": "#recognition"
   },
   {
-    "title": "Eureka Hacks",
-    "description": "Best .xyz Domain for ABC2XYZ in 2024",
+    "title": "Best .xyz Domain Award",
+    "description": "Eureka Hacks for ABC2XYZ, 2024",
     "href": "#recognition"
   }
 ];

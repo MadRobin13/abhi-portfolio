@@ -20,7 +20,7 @@
     if(h.includes('hdsb.ca/'))return 'HDSB';
     if(h.includes('codeninjas.com/'))return 'Code Ninjas';
     return name;};
-  const anchors=(links,limit=2)=> (links||[]).slice(0,limit).map(l=>`<a href="${escape(validHref(l.href))}" ${/^https?:/.test(validHref(l.href))?'target="_blank" rel="noopener noreferrer"':''}>${escape(linkLabel(l))} ↗</a>`).join('');
+  const anchors=(links,limit=2,keepLabels=false)=> (links||[]).slice(0,limit).map(l=>`<a href="${escape(validHref(l.href))}" ${/^https?:/.test(validHref(l.href))?'target="_blank" rel="noopener noreferrer"':''}>${escape(keepLabels?l.label:linkLabel(l))} ↗</a>`).join('');
   const all=content.featured||[];
   const detail=new Map((content.projects||[]).map(p=>[p.slug,p]));
   const visualKinds={ 'pet-filament':'helix','ican-sort':'grid','navi':'compass','led-matrix':'pixels','symptoai':'wave','soap':'shield','terminal-ai':'code','cad':'shape'};
@@ -46,16 +46,52 @@
     'frc-1360':['05-frc-1360-signed-2026-game-ball-human-player-memory','07-frc-1360-carrying-the-robot-with-a-drive-team-teammate','14-frc-1360-niagara-team-photo-finalist-and-engineering-in'],
     'engineering-club':['38-community-engineering-club-stairwell'],
     'hack-club':['36-community-hack-club-group-photograph-with-posters'],
-    'hackathons':['39-symptoai-hack-the-ridge-team','40-eureka-hacks-certificate-team'],
+    'hackathons':['39-symptoai-hack-the-ridge-team','40-eureka-hacks-certificate-team','45-navi-team'],
     'shad':[]
   };
   function recordMedia(id){const matched=(photosForRecord[id]||[]).map(findMedia).filter(Boolean);return matched.length?`<div class="record-media">${matched.map(m=>`<button type="button" class="record-media-item" data-media-open="${escape(m.id)}" aria-label="Open ${escape(m.title)}"><img src="${escape(m.src)}" alt="${escape(m.title)}" loading="lazy"></button>`).join('')}</div>`:'';}
   function renderRecords(items,target){const el=$(target); if(!el)return;el.innerHTML=(items||[]).map((r,i)=>`<details class="record-row"><summary><span class="record-date">${escape(r.date||'')}</span><span class="record-title">${escape(r.title)}</span><span class="record-plus" aria-hidden="true">+</span></summary><div class="record-detail"><p>${escape(r.outcome||'')}</p><p>${escape(r.body||'')}</p>${anchors(r.links,4)}${recordMedia(r.id)}</div></details>`).join('');}
   renderRecords(content.awards,'awards-list');
-  const experiences=$('experience-grid');if(experiences) experiences.innerHTML=(content.activities||[]).map((r,i)=>`<details class="experience-tile"><summary><span class="experience-title">${escape(r.title)}</span><span class="experience-more" aria-hidden="true">+</span></summary><div class="experience-body"><p>${escape(r.date||'')} ${r.outcome?'· '+escape(r.outcome):''}</p><p>${escape(r.body||'')}</p>${anchors(r.links,3)}${recordMedia(r.id)}</div></details>`).join('');
-  const repos=content.github?.items||[];let showAll=false;
-  function repositories(){const q=($('repo-query')?.value||'').trim().toLowerCase();const list=repos.filter(r=>[r.title,r.shortDescription,r.category,...(r.languages||[])].join(' ').toLowerCase().includes(q));const shown=(showAll||q)?list:list.slice(0,10);$('repo-list').innerHTML=shown.map(r=>`<a class="repo-item" href="${escape(validHref(r.repoUrl))}" target="_blank" rel="noopener noreferrer"><span><strong>${escape(r.title)}</strong><small>${escape((r.languages||[]).join(' · ')||r.category||'Public repository')}</small></span><span aria-hidden="true">↗</span></a>`).join('')||'<p>No matching repositories.</p>';$('expand-repos').hidden=showAll||!!q||list.length<=10;}
-  $('repo-query')?.addEventListener('input',repositories);$('expand-repos')?.addEventListener('click',()=>{showAll=true;repositories()});repositories();
+  const experiences=$('experience-grid');if(experiences) experiences.innerHTML=(content.activities||[]).map((r,i)=>`<details class="experience-tile"><summary><span class="experience-title">${escape(r.title)}</span><span class="experience-more" aria-hidden="true">+</span></summary><div class="experience-body"><p>${escape(r.date||'')} ${r.outcome?'· '+escape(r.outcome):''}</p><p>${escape(r.body||'')}</p>${anchors(r.links,r.id==='hackathons'?4:3,r.id==='hackathons')}${recordMedia(r.id)}</div></details>`).join('');
+  // Load public repository names and metadata directly from GitHub, not the bundled snapshot.
+  const repoList=$('repo-list'), repoQuery=$('repo-query'), expandRepos=$('expand-repos');
+  let repos=[],showAll=false,repoState='loading',refreshing=false,lastAttempt=0;
+  function repositories(){
+    if(!repoList)return;
+    const q=(repoQuery?.value||'').trim().toLowerCase();
+    const list=repos.filter(r=>[r.title,r.shortDescription,r.category,...r.languages].join(' ').toLowerCase().includes(q));
+    const shown=(showAll||q)?list:list.slice(0,10);
+    if(repoState==='loading') repoList.innerHTML='<p>Loading public repositories from GitHub…</p>';
+    else if(repoState==='error') repoList.innerHTML='<p>GitHub is temporarily unavailable. <a href="https://github.com/MadRobin13?tab=repositories" target="_blank" rel="noopener noreferrer">View repositories on GitHub ↗</a></p>';
+    else repoList.innerHTML=shown.map(r=>`<a class="repo-item" href="${escape(r.repoUrl)}" target="_blank" rel="noopener noreferrer"><span><strong>${escape(r.title)}</strong><small>${escape(r.languages.join(' · ')||r.category)}</small></span><span aria-hidden="true">↗</span></a>`).join('')||'<p>No matching repositories.</p>';
+    if(expandRepos)expandRepos.hidden=repoState!=='ready'||showAll||!!q||list.length<=10;
+  }
+  async function refreshRepositories(){
+    if(refreshing||document.hidden)return;
+    refreshing=true;lastAttempt=Date.now();
+    try{
+      const fresh=[];
+      // GitHub returns up to 100 public repositories per page.
+      for(let page=1;;page++){
+        const response=await fetch(`https://api.github.com/users/MadRobin13/repos?type=owner&sort=updated&direction=desc&per_page=100&page=${page}`,{headers:{Accept:'application/vnd.github+json'},cache:'no-cache',credentials:'omit'});
+        if(!response.ok)throw new Error('GitHub API request failed');
+        const batch=await response.json();if(!Array.isArray(batch))throw new Error('Unexpected repository response');
+        for(const r of batch){
+          if(r.private||!r.name||!/^[A-Za-z0-9_.-]+$/.test(r.name))continue;
+          fresh.push({title:r.name,shortDescription:r.description||'',category:r.archived?'Archived repository':r.fork?'Fork':'Public repository',languages:r.language?[r.language]:[],repoUrl:'https://github.com/MadRobin13/'+encodeURIComponent(r.name)});
+        }
+        if(batch.length<100)break;
+      }
+      repos=fresh;repoState='ready';
+    }catch{repos=[];repoState='error';}
+    finally{refreshing=false;repositories();}
+  }
+  if(repoList){
+    repoQuery?.addEventListener('input',repositories);expandRepos?.addEventListener('click',()=>{showAll=true;repositories()});repositories();
+    refreshRepositories();
+    window.setInterval(()=>refreshRepositories(),60000);
+    document.addEventListener('visibilitychange',()=>{if(!document.hidden&&Date.now()-lastAttempt>=60000)refreshRepositories();});
+  }
   const menu=$('menu-toggle'),mn=$('mobile-nav');menu?.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')!=='true';menu.setAttribute('aria-expanded',String(open));mn.hidden=!open;menu.innerHTML=open?'Close <span>×</span>':'Menu <span>+</span>';});mn?.addEventListener('click',e=>{if(e.target.closest('a')){mn.hidden=true;menu.setAttribute('aria-expanded','false');menu.innerHTML='Menu <span>+</span>';}});
   const dlg=$('project-dialog');const db=$('dialog-body');
   function showProject(id){const p=all.find(v=>v.id===id);if(!p||!dlg||!db)return;const d=detail.get(id),m=media[id]||{},allLinks=(d?.links?.length?d.links:p.links)||[];

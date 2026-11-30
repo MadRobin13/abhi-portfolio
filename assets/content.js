@@ -110,7 +110,7 @@ window.PORTFOLIO_CONTENT = {
       "id": "symptoai",
       "tier": "supporting",
       "title": "SymptoAI",
-      "summary": "Our team built SymptoAI, a Raspberry Pi prototype with voice, text and camera input, and won Hack the Ridge 2024.",
+      "summary": "Our team built SymptoAI, a Raspberry Pi prototype with voice, text and camera input, and won first place at Hack the Ridge 2024.",
       "detail": "Python · Raspberry Pi",
       "links": [
         {
@@ -191,17 +191,17 @@ window.PORTFOLIO_CONTENT = {
       "href": "/activities#frc-1360"
     },
     {
-      "title": "IEEE SSCS Arduino Contest",
+      "title": "International Second Place Award in the IEEE SSCS Arduino Contest 2025",
       "text": "Second place in the 2025 high school category.",
       "href": "/awards#ieee-sscs-2025"
     },
     {
-      "title": "Youth Climate Action Fund",
+      "title": "$6,000 Youth Climate Action Fund Grant Winner",
       "text": "I secured $6,000 to develop my filament maker.",
       "href": "/awards#climate-grant"
     },
     {
-      "title": "Samsung Solve for Tomorrow",
+      "title": "$5,000 National Finalist in Samsung Solve for Tomorrow 2026",
       "text": "Our recycling robot reached the national finals.",
       "href": "/awards#samsung-2026"
     }
@@ -210,13 +210,13 @@ window.PORTFOLIO_CONTENT = {
     {
       "id": "ieee-sscs-2025",
       "date": "2025",
-      "title": "IEEE SSCS Arduino Contest",
+      "title": "International Second Place Award in the IEEE SSCS Arduino Contest 2025",
       "outcome": "Second place in the 2025 high school category.",
       "body": "Muse, my head controlled assistive mouse, received second place recognition in the high school category. I developed its firmware, electronics and printed housing.",
       "links": [
         {
           "label": "IEEE results",
-          "href": "https://sscs.ieee.org/education/sscs-arduino-contest/"
+          "href": "https://arduino-contest.sscs.ieee.org/winners"
         },
         {
           "label": "Muse",
@@ -227,7 +227,7 @@ window.PORTFOLIO_CONTENT = {
     {
       "id": "climate-grant",
       "date": "2025 to 26",
-      "title": "Oakville Youth Climate Action Fund",
+      "title": "$6,000 Youth Climate Action Fund Grant Winner",
       "outcome": "I secured $6,000 to develop my filament maker.",
       "body": "I secured project funding to design, test and demonstrate a bottle recycling system. The prototype produced material I used for finished 3D prints.",
       "links": [
@@ -244,7 +244,7 @@ window.PORTFOLIO_CONTENT = {
     {
       "id": "samsung-2026",
       "date": "2026",
-      "title": "Samsung Solve for Tomorrow Canada",
+      "title": "$5,000 National Finalist in Samsung Solve for Tomorrow 2026",
       "outcome": "National finalist · CAD $5,000 to purchase technology for our school",
       "body": "Our ICanSort team reached the national finalist stage and won $5,000 to purchase technology for our school. I led substantial software, electrical and CAD development and helped present the recycling robot to Samsung.",
       "links": [
@@ -286,8 +286,8 @@ window.PORTFOLIO_CONTENT = {
     {
       "id": "hack-the-ridge",
       "date": "2024",
-      "title": "Hack the Ridge",
-      "outcome": "Overall winner · team award",
+      "title": "First Place Award at Hack the Ridge 2024",
+      "outcome": "First place · team award",
       "body": "Our team built SymptoAI, a Raspberry Pi assistance prototype combining voice, text and computer vision.",
       "links": [
         {
@@ -303,13 +303,17 @@ window.PORTFOLIO_CONTENT = {
     {
       "id": "eureka-hacks",
       "date": "2024",
-      "title": "Eureka Hacks",
+      "title": "Best Use of AI and Best .xyz Domain Awards at Eureka Hacks 2024",
       "outcome": "Best Use of AI · Best .xyz Domain",
       "body": "Our team built ABC2XYZ to help people with dietary restrictions share food across cultures. We won the Best Use of AI Award and Best .xyz Domain Award at Eureka Hacks 2024.",
       "links": [
         {
           "label": "FoodABC2XYZ Devpost",
           "href": "https://devpost.com/software/food-abc-2-xyz"
+        },
+        {
+          "label": "Featured project",
+          "href": "/#abc2xyz"
         }
       ]
     }
@@ -350,15 +354,9 @@ window.PORTFOLIO_CONTENT = {
     {
       "id": "code-ninjas",
       "date": "Summer 2026",
-      "title": "Code Ninjas",
+      "title": "Coding and Robotics Instructor at Code Ninjas",
       "outcome": "Educational cooperative education · coding instructor",
-      "body": "I spent 317 hours teaching programming, robotics and 3D design at Code Ninjas in summer 2026. That includes 97 hours I chose to stay beyond my required placement. I helped younger students debug Scratch, Roblox, Minecraft and LEGO projects themselves.",
-      "links": [
-        {
-          "label": "Mississauga West location",
-          "href": "https://www.codeninjas.com/mississauga-west-on-ca"
-        }
-      ]
+      "body": "I spent 317 hours teaching programming, robotics and 3D design at Code Ninjas Mississauga West in summer 2026. That includes 97 hours I chose to stay beyond my required placement. I helped younger students debug Scratch, Roblox, Minecraft and LEGO projects themselves."
     },
     {
       "id": "makers-making-change",
@@ -368,8 +366,8 @@ window.PORTFOLIO_CONTENT = {
       "body": "I assembled, soldered and tested accessible toys and switches and helped teach other students. Together, the school workshop produced 42 adapted toys and 42 switches.",
       "links": [
         {
-          "label": "School workshop report",
-          "href": "https://www.hdsb.ca/news-spotlight-on-schools/posts/abbey-park-high-school-students-build-over-80-devices-for-children-with-disabilities/"
+          "label": "Makers Making Change",
+          "href": "https://www.makersmakingchange.com/news/abbey-park-high-school-students-build-over-80-devices-for-children-with-disabili-MCL6PKGUMVNNARVHBZ4FPLCW7F5I"
         }
       ]
     },
@@ -378,26 +376,14 @@ window.PORTFOLIO_CONTENT = {
       "date": "2019 to 2021",
       "title": "FIRST LEGO League",
       "outcome": "Participant, then mentor",
-      "body": "I competed in FIRST LEGO League from 2019 to 2021 and later returned as a mentor. I helped younger students program their robots and work on their innovation projects.",
-      "links": [
-        {
-          "label": "FIRST LEGO League",
-          "href": "https://www.firstinspires.org/programs/fll/"
-        }
-      ]
+      "body": "I competed in FIRST LEGO League from 2019 to 2021 and later returned as a mentor. I helped younger students program their robots and work on their innovation projects."
     },
     {
       "id": "ftc",
       "date": "2021 to 2022",
       "title": "FIRST Tech Challenge",
       "outcome": "Design Lead",
-      "body": "After LEGO League, I spent the 2021 to 2022 season in FIRST Tech Challenge as Design Lead before joining FRC. It helped me build the mechanical design habits I later brought to larger robots and independent CAD projects.",
-      "links": [
-        {
-          "label": "FIRST programs",
-          "href": "https://www.firstinspires.org/programs/ftc/"
-        }
-      ]
+      "body": "After LEGO League, I spent the 2021 to 2022 season in FIRST Tech Challenge as Design Lead before joining FRC. It helped me build the mechanical design habits I later brought to larger robots and independent CAD projects."
     },
     {
       "id": "girl-guides-outreach",
@@ -424,13 +410,7 @@ window.PORTFOLIO_CONTENT = {
       "date": "2025",
       "title": "Shad Canada",
       "outcome": "Saint Mary’s University",
-      "body": "I worked with peers on engineering, design and entrepreneurship projects during the Shad program at Saint Mary’s University.",
-      "links": [
-        {
-          "label": "Shad Canada",
-          "href": "https://www.shad.ca/"
-        }
-      ]
+      "body": "I worked with peers on engineering, design and entrepreneurship projects during the Shad program at Saint Mary’s University."
     },
     {
       "id": "scouts",
@@ -447,20 +427,20 @@ window.PORTFOLIO_CONTENT = {
       "body": "At Hack the North 2026, I worked on NAVI’s mechanical design, fabrication, display interface and elevator integration. Earlier team projects included SymptoAI and ABC2XYZ.",
       "links": [
         {
-          "label": "My Devpost projects",
-          "href": "https://devpost.com/MadRobin13"
-        },
-        {
-          "label": "SymptoAI",
+          "label": "SymptoAI · Devpost",
           "href": "https://devpost.com/software/symptoai-h2fgcu"
         },
         {
-          "label": "ABC2XYZ",
+          "label": "ABC2XYZ · Devpost",
           "href": "https://devpost.com/software/food-abc-2-xyz"
         },
         {
-          "label": "Stratosphere",
+          "label": "Stratosphere · Devpost",
           "href": "https://devpost.com/software/stratosphere"
+        },
+        {
+          "label": "NAVI · Devpost",
+          "href": "https://devpost.com/software/navi-pk39h6"
         }
       ]
     }
@@ -786,7 +766,7 @@ window.PORTFOLIO_CONTENT = {
       "category": "Software & computer vision",
       "period": "Hack the Ridge · 2024",
       "headline": "A health assistant prototype running on Raspberry Pi.",
-      "summary": "Our team built SymptoAI, a health assistant prototype on a Raspberry Pi that accepted voice, text and camera input. We won Hack the Ridge 2024.",
+      "summary": "Our team built SymptoAI, a health assistant prototype on a Raspberry Pi that accepted voice, text and camera input. We won first place at Hack the Ridge 2024.",
       "role": "Software development · Hardware integration",
       "tools": [
         "Python",
