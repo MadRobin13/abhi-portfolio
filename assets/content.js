@@ -4,7 +4,7 @@ window.PORTFOLIO_CONTENT = {
       "id": "frc-1360",
       "tier": "flagship",
       "title": "FRC 1360",
-      "summary": "I started in Team 1360’s FIRST community through LEGO League in 2019 and joined FRC in 2022. I led programming for the 2025 and 2026 robots, working on autonomous scoring and shots calculated while driving.",
+      "summary": "I started in Team 1360’s FIRST community through LEGO League in 2019 and joined FRC in September 2022. I led programming for the 2025 and 2026 robots, working on autonomous scoring and shots calculated while driving. Orbit Robotics qualified for the 2026 FIRST Championship.",
       "detail": "Java · WPILib · PhotonVision",
       "links": [
         {
@@ -59,7 +59,7 @@ window.PORTFOLIO_CONTENT = {
       "id": "splitter",
       "tier": "supporting",
       "title": "Splittr",
-      "summary": "I designed the PCB and printed enclosure for a USB hub with four USB-A ports, giving our robotics workspace more accessible connections.",
+      "summary": "I designed the PCB and 3D printed enclosure for a USB hub with four USB-A ports. It gave my laptop and others with too few USB-A ports the connections needed to serve as FRC driver stations.",
       "detail": "Custom PCB · Enclosure design",
       "links": [
         {
@@ -80,8 +80,8 @@ window.PORTFOLIO_CONTENT = {
       "detail": "Computer vision · Robotics",
       "links": [
         {
-          "label": "Recognition",
-          "href": "/awards#samsung-2026"
+          "label": "Samsung",
+          "href": "https://news.samsung.com/ca/samsung-canada-announces-winners-of-the-2025-2026-solve-for-tomorrow-contest"
         }
       ]
     },
@@ -93,8 +93,8 @@ window.PORTFOLIO_CONTENT = {
       "detail": "Indoor navigation · Interfaces",
       "links": [
         {
-          "label": "My contribution",
-          "href": "/activities#hackathons"
+          "label": "Devpost",
+          "href": "https://devpost.com/software/navi-pk39h6"
         }
       ]
     },
@@ -102,7 +102,7 @@ window.PORTFOLIO_CONTENT = {
       "id": "led-matrix",
       "tier": "supporting",
       "title": "Arduino LED Matrix",
-      "summary": "I made an LED matrix driven by an Arduino for my dad. I programmed several light patterns, a countdown and an animated Pong game.",
+      "summary": "I made an LED matrix driven by an Arduino for my dad. I programmed sound-reactive lighting, several light patterns, a countdown and an animated Pong game.",
       "detail": "Arduino · FastLED",
       "links": [
         {
@@ -196,7 +196,7 @@ window.PORTFOLIO_CONTENT = {
   "highlights": [
     {
       "title": "Programming Lead · FRC 1360",
-      "text": "FIRST with Team 1360 since 2019. FRC programmer from 2022 and lead for two seasons.",
+      "text": "FIRST with Team 1360 since 2019. FRC programmer since September 2022 and lead for two seasons.",
       "href": "/activities#frc-1360"
     },
     {
@@ -221,7 +221,7 @@ window.PORTFOLIO_CONTENT = {
       "date": "2025",
       "title": "IEEE SSCS Arduino Contest",
       "outcome": "Second place in the 2025 high school category.",
-      "body": "Muse, my controlled through motion assistive mouse, received second place recognition in the high school category. I developed its firmware, electronics and printed housing.",
+      "body": "Muse, my head controlled assistive mouse, received second place recognition in the high school category. I developed its firmware, electronics and printed housing.",
       "links": [
         {
           "label": "IEEE results",
@@ -238,7 +238,7 @@ window.PORTFOLIO_CONTENT = {
       "date": "2025 to 26",
       "title": "Oakville Youth Climate Action Fund",
       "outcome": "I secured $6,000 to develop my filament maker.",
-      "body": "I secured project funding to design, test and demonstrate a bottle recycling recycling system. The prototype produced material I used for finished 3D prints.",
+      "body": "I secured project funding to design, test and demonstrate a bottle recycling system. The prototype produced material I used for finished 3D prints.",
       "links": [
         {
           "label": "Project coverage",
@@ -254,8 +254,8 @@ window.PORTFOLIO_CONTENT = {
       "id": "samsung-2026",
       "date": "2026",
       "title": "Samsung Solve for Tomorrow Canada",
-      "outcome": "National finalist · CAD $5,000 for our school",
-      "body": "Our ICanSort team reached the national finalist stage and earned technology for our school. I led substantial software, electrical and CAD development and helped present the recycling robot to Samsung.",
+      "outcome": "National finalist · CAD $5,000 to purchase technology for our school",
+      "body": "Our ICanSort team reached the national finalist stage and won $5,000 to purchase technology for our school. I led substantial software, electrical and CAD development and helped present the recycling robot to Samsung.",
       "links": [
         {
           "label": "ICanSort",
@@ -265,10 +265,10 @@ window.PORTFOLIO_CONTENT = {
     },
     {
       "id": "frc",
-      "date": "2019 onward",
+      "date": "FRC since September 2022",
       "title": "Orbit Robotics · FRC Team 1360",
-      "outcome": "Started in FIRST LEGO League in 2019. Joined FRC in 2022 and led programming for the 2025 and 2026 seasons.",
-      "body": "I joined Team 1360’s FIRST community through LEGO League in 2019. After moving into FRC in 2022, I led programming for two seasons. Our team earned the Quality Award in 2025 and several district and provincial awards in 2026, including FIRST Impact and Engineering Inspiration.",
+      "outcome": "Started in FIRST LEGO League in 2019. Joined FRC in September 2022 and led programming for the 2025 and 2026 seasons.",
+      "body": "I joined Team 1360’s FIRST community through LEGO League in 2019. After moving into FRC in September 2022, I led programming for two seasons. Our team earned the Quality Award in 2025 and several district and provincial awards in 2026, including FIRST Impact and Engineering Inspiration. Orbit Robotics qualified for the 2026 FIRST Championship.",
       "links": [
         {
           "label": "Leadership & contribution",
@@ -326,10 +326,10 @@ window.PORTFOLIO_CONTENT = {
   "activities": [
     {
       "id": "frc-1360",
-      "date": "FIRST since 2019, FRC from 2022 to 2026",
+      "date": "FIRST since 2019, FRC since September 2022",
       "title": "Orbit Robotics · FRC 1360",
       "outcome": "Four FRC seasons; Programming Lead for 2024 to 25 and 2025 to 26",
-      "body": "I started in LEGO League in 2019 before joining FRC in 2022. I led the programming subteam for the 2025 and 2026 seasons, working on vision alignment and autonomous scoring while mentoring around 17 to 20 programmers. I also served as Human Player during competition.",
+      "body": "I started in LEGO League in 2019 before joining FRC in September 2022. I led the programming subteam for the 2025 and 2026 seasons, working on vision alignment and autonomous scoring while mentoring around 17 to 20 programmers. I also served as Human Player during competition.",
       "links": [
         {
           "label": "2025 robot code",
@@ -480,10 +480,10 @@ window.PORTFOLIO_CONTENT = {
       "number": "01",
       "title": "FRC Team 1360",
       "category": "Autonomous robotics",
-      "period": "FIRST since 2019, FRC from 2022 to 2026",
+      "period": "FIRST since 2019, FRC since September 2022",
       "headline": "Autonomous scoring, engineered for competition.",
-      "summary": "I joined Team 1360’s FIRST community in 2019 through LEGO League and moved into FRC in 2022. As Programming Lead in 2025 and 2026, I worked on autonomous routines and using camera vision alignment for our competition robots.",
-      "role": "FIRST participant since 2019. FRC member from 2022, Programming Lead for the 2025 and 2026 seasons.",
+      "summary": "I joined Team 1360’s FIRST community in 2019 through LEGO League and moved into FRC in September 2022. As Programming Lead in 2025 and 2026, I worked on autonomous routines and using camera vision alignment for our competition robots.",
+      "role": "FIRST participant since 2019. FRC member since September 2022, Programming Lead for the 2025 and 2026 seasons.",
       "tools": [
         "Java",
         "WPILib",
@@ -503,7 +503,7 @@ window.PORTFOLIO_CONTENT = {
         },
         {
           "title": "Autonomous scoring",
-          "text": "Built autonomous scoring sequences in 2025. In 2026, I worked on shooting while moving calculations that accounted for robot motion, with aim corrections and field restrictions restrictions."
+          "text": "Built autonomous scoring sequences in 2025. In 2026, I worked on shooting while moving calculations that accounted for robot motion, with aim corrections and field restrictions."
         },
         {
           "title": "Electrical & testing",
@@ -528,8 +528,8 @@ window.PORTFOLIO_CONTENT = {
           "text": "I tested across software, electrical and mechanical boundaries, combining robot simulation with direct hardware debugging to investigate how the full system behaved."
         }
       ],
-      "result": "The 2026 robot used my calculations to aim and shoot while driving, with additional code handling field restrictions. I also led programming for two seasons and helped newer programmers take ownership of their own code.",
-      "recognition": "Team recognition includes the 2025 Quality Award and 2026 FIRST Impact and Engineering Inspiration awards.",
+      "result": "The 2026 robot used my calculations to aim and shoot while driving, with additional code handling field restrictions. I also led programming for two seasons and helped newer programmers take ownership of their own code. Orbit Robotics qualified for the 2026 FIRST Championship.",
+      "recognition": "Team recognition includes the 2025 Quality Award and 2026 FIRST Impact and Engineering Inspiration awards. Orbit Robotics qualified for the 2026 FIRST Championship.",
       "links": [
         {
           "label": "Orbit Robotics",
@@ -689,7 +689,7 @@ window.PORTFOLIO_CONTENT = {
       "category": "Vision & physical computing",
       "period": "2026",
       "headline": "A recycling robot that explains what it sorts.",
-      "summary": "I spearheaded ICanSort’s software, electrical systems and CAD: a robotic recycling system and Samsung Solve for Tomorrow Canada national finalist that secured $5,000 for our school.",
+      "summary": "I spearheaded ICanSort’s software, electrical systems and CAD: a robotic recycling system and Samsung Solve for Tomorrow Canada national finalist that secured $5,000 to purchase technology for our school.",
       "role": "Technical development · CAD · Presenter",
       "tools": [
         "Computer vision",
@@ -699,7 +699,7 @@ window.PORTFOLIO_CONTENT = {
         "Voice interface"
       ],
       "build": [
-        "ICanSort combines computer vision classification with a physical waste sorting mechanism. Biggie, its interactive on screen robotic mascot, verbally teaches children how to sort their waste.",
+        "ICanSort combines computer vision classification with an autonomous physical waste sorting mechanism. Bin-E, its interactive on screen robotic mascot, verbally teaches children how to sort their waste.",
         "I spearheaded much of the technical development, handling most of the software and electrical work, essentially all of the CAD, and substantial robotics integration. I was also one of two presenters who demonstrated the project to Samsung in Mississauga."
       ],
       "contributions": [
@@ -719,25 +719,25 @@ window.PORTFOLIO_CONTENT = {
       "decisions": [
         {
           "title": "Separate the sorter from the teacher",
-          "text": "Classification and actuator control handle the physical task. Biggie gives the user an educational experience, so the system can explain recycling as well as perform a sorting action."
+          "text": "Classification and actuator control handle the physical task. Bin-E gives the user an educational experience, so the system can explain recycling as well as perform a sorting action."
         },
         {
           "title": "Design across disciplines",
           "text": "Owning substantial CAD, software and electrical work made their connections central to my role. The mechanism and the interface needed to function together as a demonstrable system."
         }
       ],
-      "result": "Developed a functional recycling and educational system, presented live to Samsung. ICanSort reached national finalist status in Samsung Solve for Tomorrow Canada and secured CAD $5,000 for our school.",
-      "recognition": "Samsung Solve for Tomorrow Canada national finalist, 2026. CAD $5,000 awarded to our school.",
+      "result": "Developed a functional recycling and educational system, presented live to Samsung. ICanSort reached national finalist status in Samsung Solve for Tomorrow Canada and secured CAD $5,000 to purchase technology for our school.",
+      "recognition": "Samsung Solve for Tomorrow Canada national finalist, 2026. CAD $5,000 awarded to purchase technology for our school.",
       "links": [
         {
           "label": "Samsung Solve for Tomorrow",
-          "href": "https://news.samsung.com/ca/tag/solve-for-tomorrow"
+          "href": "https://news.samsung.com/ca/samsung-canada-announces-winners-of-the-2025-2026-solve-for-tomorrow-contest"
         }
       ],
       "media": {
         "id": "ican-hero",
-        "title": "ICanSort, meet Biggie",
-        "detail": "System photograph and a real Biggie interface capture reserved."
+        "title": "ICanSort, meet Bin-E",
+        "detail": "System photograph and a real Bin-E interface capture reserved."
       }
     },
     {
@@ -750,14 +750,14 @@ window.PORTFOLIO_CONTENT = {
       "summary": "At Hack the North 2026, our team built NAVI to navigate indoor spaces, including travel between floors. I designed its printed mechanical parts, worked on its screen interface and developed the elevator integration.",
       "role": "CAD & printing · Display UI · Elevator integration",
       "tools": [
-        "Depth imaging",
-        "Persistent mapping",
+        "RGB cameras",
+        "3D SLAM",
         "CAD",
         "3D printing",
         "Interface design"
       ],
       "build": [
-        "At Hack the North 2026, our team built NAVI to navigate indoor spaces. Its depth camera and mapping system helped it operate inside buildings, while elevator integration addressed movement between floors.",
+        "At Hack the North 2026, our team built NAVI to navigate indoor spaces. It used two RGB cameras for 3D SLAM, and we developed and tested elevator integration to allow it to travel between floors.",
         "I designed and printed mechanical parts for the robot, developed its on screen interface and meeting recording feature, and worked on the elevator integration."
       ],
       "contributions": [
@@ -771,7 +771,7 @@ window.PORTFOLIO_CONTENT = {
         },
         {
           "title": "Beyond a single floor",
-          "text": "Developed integration for elevator travel between floors. I also worked on meeting recording features."
+          "text": "Developed and tested integration for elevator travel between floors. I also worked on meeting recording features."
         }
       ],
       "decisions": [
@@ -1106,7 +1106,7 @@ window.PORTFOLIO_CONTENT = {
         "slug": "Muse",
         "title": "Muse",
         "category": "Robotics & embedded",
-        "shortDescription": "Wearable controlled through motion mouse with head, arm and hand modes.",
+        "shortDescription": "Wearable assistive mouse with head, arm and hand control modes.",
         "languages": [
           "C++"
         ],

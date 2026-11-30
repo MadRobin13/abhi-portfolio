@@ -39,7 +39,7 @@ window.ABHI_PROJECT_EVIDENCE = {
   "ican-sort": [
     "30-ican-sort-icansort-assembled-three-stream-recycling-pro",
     "31-ican-sort-icansort-samsung-team-photograph",
-    "32-symptoai-project-team-in-front-of-green-screen-wall",
+    "32-ican-sort-team-in-front-of-green-screen-wall",
     "46-ican-sort-community-impact-recognition"
   ],
   "navi": [

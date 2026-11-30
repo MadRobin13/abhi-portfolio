@@ -539,15 +539,15 @@ window.ABHI_ARCHIVE = [
     ]
   },
   {
-    "id": "32-symptoai-project-team-in-front-of-green-screen-wall",
+    "id": "32-ican-sort-team-in-front-of-green-screen-wall",
     "type": "photo",
     "group": "ican-sort",
     "groups": [
       "ican-sort"
     ],
     "title": "ICanSort team photo, green-screen setting",
-    "src": "assets/media/photos/32-symptoai-project-team-in-front-of-green-screen-wall.webp",
-    "original": "assets/media/photos/32-symptoai-project-team-in-front-of-green-screen-wall.webp",
+    "src": "assets/media/photos/32-ican-sort-team-in-front-of-green-screen-wall.webp",
+    "original": "assets/media/photos/32-ican-sort-team-in-front-of-green-screen-wall.webp",
     "originalName": "F6BE1216-133A-4F39-A5FF-2DB5E67E1E05.jpeg",
     "review": true,
     "dimensions": [
@@ -641,7 +641,7 @@ window.ABHI_ARCHIVE = [
     ],
     "title": "DVD Pong : original game logo",
     "src": "assets/images/dvd-pong-logo.png",
-    "original": "assets/images/dvd-pong-logo.webp",
+    "original": "assets/images/dvd-pong-logo.png",
     "originalName": "original archive: dvd-pong-logo.png",
     "review": false,
     "dimensions": []

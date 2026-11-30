@@ -40,7 +40,7 @@
   const photosForRecord={
     'eureka-hacks':['40-eureka-hacks-certificate-team'],
     'hack-the-ridge':['39-symptoai-hack-the-ridge-team'],
-    'samsung-2026':['31-ican-sort-icansort-samsung-team-photograph','32-symptoai-project-team-in-front-of-green-screen-wall'],
+    'samsung-2026':['31-ican-sort-icansort-samsung-team-photograph','32-ican-sort-team-in-front-of-green-screen-wall'],
     'climate-grant':['24-pet-filament-with-oakville-mayor-at-youth-climate-actio'],
     'frc':['14-frc-1360-niagara-team-photo-finalist-and-engineering-in'],
     'frc-1360':['05-frc-1360-signed-2026-game-ball-human-player-memory','07-frc-1360-carrying-the-robot-with-a-drive-team-teammate','14-frc-1360-niagara-team-photo-finalist-and-engineering-in'],

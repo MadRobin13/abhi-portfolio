@@ -20,7 +20,7 @@ for (const p of pages) {
   assert(!/[\u2013\u2014]/.test(p), 'No en/em dashes in public page source or displayed content');
 }
 assert(about.includes('2019 through LEGO League'));
-assert(about.includes('FRC in 2022'));
+assert(about.includes('FRC in September 2022'));
 assert(!about.includes("figuring out why something doesn't work"));
 assert(!about.includes('test, troubleshoot, and improve'));
 assert(index.includes('2019 through LEGO League'));
